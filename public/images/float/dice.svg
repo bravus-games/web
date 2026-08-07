@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <defs><filter id="s" x="-20%" y="-10%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0B1020" flood-opacity="0.12"/></filter></defs>
+  <g filter="url(#s)">
+    <rect x="18" y="18" width="144" height="144" rx="32" fill="#FFFFFF" stroke="#E8ECF1" stroke-width="3"/>
+    <circle cx="56" cy="56" r="10" fill="#0B1020"/>
+    <circle cx="124" cy="56" r="10" fill="#0B1020"/>
+    <circle cx="90" cy="90" r="10" fill="#2F6BFF"/>
+    <circle cx="56" cy="124" r="10" fill="#0B1020"/>
+    <circle cx="124" cy="124" r="10" fill="#0B1020"/>
+  </g>
+</svg>

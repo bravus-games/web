@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#2F6BFF"/>
+  <ellipse cx="400" cy="380" rx="210" ry="240" fill="#FFFFFF"/>
+  <rect x="360" y="600" width="80" height="120" fill="#FFFFFF"/>
+  <rect x="300" y="720" width="200" height="56" rx="12" fill="#FFFFFF"/>
+  <circle cx="400" cy="340" r="70" fill="#00C8FF"/>
+  <polygon points="400,210 418,258 470,258 428,288 444,338 400,308 356,338 372,288 330,258 382,258" fill="#0B1020"/>
+  <rect x="0" y="0" width="120" height="1000" fill="#0B1020" opacity="0.12"/>
+  <text x="80" y="900" font-family="Sora, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF" letter-spacing="4">COPERO</text>
+</svg>

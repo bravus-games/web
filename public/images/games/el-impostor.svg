@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#0B1020"/>
+  <polygon points="0,0 800,0 800,720 0,1000" fill="#2F6BFF"/>
+  <circle cx="400" cy="420" r="220" fill="#0B1020"/>
+  <circle cx="400" cy="420" r="150" fill="#2F6BFF"/>
+  <circle cx="400" cy="420" r="72" fill="#0B1020"/>
+  <circle cx="348" cy="396" r="18" fill="#FFFFFF"/>
+  <circle cx="452" cy="396" r="18" fill="#FFFFFF"/>
+  <path d="M350 460 C375 495 425 495 450 460" stroke="#00C8FF" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <text x="80" y="900" font-family="Sora, Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" opacity="0.9" letter-spacing="4">IMPOSTOR</text>
+</svg>

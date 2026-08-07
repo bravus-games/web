@@ -1,0 +1,177 @@
+{
+  "categories": [
+    {
+      "id": "party",
+      "nameKey": "games.categories.party.name",
+      "descriptionKey": "games.categories.party.description"
+    },
+    {
+      "id": "daily",
+      "nameKey": "games.categories.daily.name",
+      "descriptionKey": "games.categories.daily.description"
+    },
+    {
+      "id": "sports",
+      "nameKey": "games.categories.sports.name",
+      "descriptionKey": "games.categories.sports.description"
+    }
+  ],
+  "games": [
+    {
+      "id": "el-impostor",
+      "slug": "el-impostor",
+      "nameKey": "games.items.elImpostor",
+      "category": "party",
+      "status": "coming-soon",
+      "image": "/images/games/el-impostor.svg",
+      "accent": "#2F6BFF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "la-mayoria",
+      "slug": "la-mayoria",
+      "nameKey": "games.items.laMayoria",
+      "category": "party",
+      "status": "coming-soon",
+      "image": "/images/games/la-mayoria.svg",
+      "accent": "#00C8FF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "la-coartada",
+      "slug": "la-coartada",
+      "nameKey": "games.items.laCoartada",
+      "category": "party",
+      "status": "coming-soon",
+      "image": "/images/games/la-coartada.svg",
+      "accent": "#2F6BFF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "castronegro",
+      "slug": "castronegro",
+      "nameKey": "games.items.castronegro",
+      "category": "party",
+      "status": "coming-soon",
+      "image": "/images/games/castronegro.svg",
+      "accent": "#111111",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "el-orden",
+      "slug": "el-orden",
+      "nameKey": "games.items.elOrden",
+      "category": "daily",
+      "status": "coming-soon",
+      "image": "/images/games/el-orden.svg",
+      "accent": "#2F6BFF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "cerca-cerca",
+      "slug": "cerca-cerca",
+      "nameKey": "games.items.cercaCerca",
+      "category": "daily",
+      "status": "coming-soon",
+      "image": "/images/games/cerca-cerca.svg",
+      "accent": "#00C8FF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "palabra-oculta",
+      "slug": "palabra-oculta",
+      "nameKey": "games.items.palabraOculta",
+      "category": "daily",
+      "status": "coming-soon",
+      "image": "/images/games/palabra-oculta.svg",
+      "accent": "#2F6BFF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "combo-diario",
+      "slug": "combo-diario",
+      "nameKey": "games.items.comboDiario",
+      "category": "daily",
+      "status": "coming-soon",
+      "image": "/images/games/combo-diario.svg",
+      "accent": "#00C8FF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "tipo-7a0",
+      "slug": "tipo-7a0",
+      "nameKey": "games.items.tipo7a0",
+      "category": "sports",
+      "status": "coming-soon",
+      "image": "/images/games/tipo-7a0.svg",
+      "accent": "#2F6BFF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "copero",
+      "slug": "copero",
+      "nameKey": "games.items.copero",
+      "category": "sports",
+      "status": "coming-soon",
+      "image": "/images/games/copero.svg",
+      "accent": "#00C8FF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "golazo",
+      "slug": "golazo",
+      "nameKey": "games.items.golazo",
+      "category": "sports",
+      "status": "coming-soon",
+      "image": "/images/games/golazo.svg",
+      "accent": "#2F6BFF",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    },
+    {
+      "id": "manager-pro",
+      "slug": "manager-pro",
+      "nameKey": "games.items.managerPro",
+      "category": "sports",
+      "status": "coming-soon",
+      "image": "/images/games/manager-pro.svg",
+      "accent": "#111111",
+      "stores": {
+        "googlePlay": null,
+        "appStore": null
+      }
+    }
+  ]
+}

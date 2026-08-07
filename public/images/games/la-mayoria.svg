@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#00C8FF"/>
+  <rect x="0" y="0" width="800" height="1000" fill="#0B1020" opacity="0.08"/>
+  <circle cx="250" cy="430" r="150" fill="#FFFFFF"/>
+  <circle cx="400" cy="430" r="150" fill="#FFFFFF" opacity="0.72"/>
+  <circle cx="550" cy="430" r="150" fill="#FFFFFF" opacity="0.44"/>
+  <rect x="70" y="70" width="120" height="120" fill="#2F6BFF" transform="rotate(-8 130 130)"/>
+  <text x="80" y="900" font-family="Sora, Arial, sans-serif" font-size="42" font-weight="700" fill="#0B1020" letter-spacing="2">MAYORÍA</text>
+</svg>

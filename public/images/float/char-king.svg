@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="300" viewBox="0 0 240 300">
+  <defs><filter id="s" x="-20%" y="-10%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0B1020" flood-opacity="0.14"/></filter></defs>
+  <g filter="url(#s)">
+    <rect x="55" y="110" width="130" height="150" rx="40" fill="#0B1020"/>
+    <circle cx="120" cy="95" r="48" fill="#FFD7A8"/>
+    <path d="M78 58 H162 L150 92 H90 Z" fill="#00C8FF"/>
+    <rect x="106" y="28" width="28" height="34" rx="6" fill="#2F6BFF"/>
+    <circle cx="104" cy="92" r="5" fill="#0B1020"/>
+    <circle cx="136" cy="92" r="5" fill="#0B1020"/>
+    <path d="M104 112 C112 122 128 122 136 112" stroke="#0B1020" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

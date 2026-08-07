@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#00C8FF"/>
+  <circle cx="400" cy="380" r="220" fill="#FFFFFF"/>
+  <circle cx="400" cy="380" r="140" fill="#2F6BFF"/>
+  <circle cx="400" cy="380" r="56" fill="#FFFFFF"/>
+  <rect x="120" y="700" width="560" height="18" rx="9" fill="#0B1020" opacity="0.2"/>
+  <text x="80" y="900" font-family="Sora, Arial, sans-serif" font-size="40" font-weight="700" fill="#0B1020" letter-spacing="2">GOLAZO</text>
+</svg>

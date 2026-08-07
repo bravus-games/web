@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+:root {
+  --section-space-xl: 112px;
+  --section-space-lg: 88px;
+  --section-space-md: 64px;
+  --section-space-sm: 48px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-cover: 22px;
+  --radius-pill: 999px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 200ms;
+  --duration-base: 240ms;
+}
+
+@theme {
+  --color-brand: #2f6bff;
+  --color-brand-secondary: #00c8ff;
+  --color-ink: #0b1020;
+  --color-surface: #ffffff;
+  --color-muted: #f5f7fa;
+  --color-subtle: #667085;
+  --color-border: #e8ecf1;
+  --color-footer: #0b1020;
+
+  --font-display: var(--font-sora), "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-sora), "Sora", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sora), "Sora", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-brand) 22%, white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+}
+
+.font-display {
+  font-family: var(--font-sora), "Sora", ui-sans-serif, system-ui, sans-serif;
+}
+
+.section-space {
+  padding-block: var(--section-space-sm);
+}
+
+@media (min-width: 768px) {
+  .section-space {
+    padding-block: var(--section-space-md);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-space {
+    padding-block: var(--section-space-lg);
+  }
+}
+
+@media (min-width: 1280px) {
+  .section-space {
+    padding-block: var(--section-space-xl);
+  }
+}
+
+.section-space-tight {
+  padding-block: var(--section-space-sm);
+}
+
+@media (min-width: 1024px) {
+  .section-space-tight {
+    padding-block: var(--section-space-lg);
+  }
+}
+
+.text-h1 {
+  font-size: clamp(2.5rem, 5.5vw, 5.5rem);
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+}
+
+.text-h2 {
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.text-h3 {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+#juegos,
+#estudio,
+#contacto {
+  scroll-margin-top: 5rem;
+}
+
+/* Brand angle — logo block signature */
+.brand-angle-clip {
+  clip-path: polygon(0 0, 100% 0, 100% 78%, 0 100%);
+}
+
+.brand-angle-indicator {
+  width: 22px;
+  height: 6px;
+  background: var(--color-brand);
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 0 100%);
+}
+
+.games-coverflow-slide {
+  transform: translate3d(0, 0, 0) scale(var(--slide-scale, 1))
+    rotateY(var(--slide-rotate, 0deg));
+  opacity: var(--slide-opacity, 1);
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    transform var(--duration-base) var(--ease-out);
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .games-coverflow-slide {
+    transition: none;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

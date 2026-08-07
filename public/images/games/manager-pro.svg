@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#2F6BFF"/>
+  <rect x="140" y="220" width="520" height="120" rx="20" fill="#FFFFFF"/>
+  <rect x="180" y="260" width="200" height="20" rx="8" fill="#00C8FF"/>
+  <rect x="180" y="300" width="140" height="14" rx="7" fill="#0B1020" opacity="0.25"/>
+  <rect x="140" y="380" width="240" height="320" rx="24" fill="#0B1020"/>
+  <rect x="420" y="380" width="240" height="150" rx="24" fill="#FFFFFF"/>
+  <rect x="420" y="550" width="240" height="150" rx="24" fill="#00C8FF"/>
+  <text x="80" y="900" font-family="Sora, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" letter-spacing="2">MANAGER PRO</text>
+</svg>

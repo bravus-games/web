@@ -1,0 +1,55 @@
+{
+  "process": [
+    {
+      "id": "idea",
+      "titleKey": "process.steps.idea.title",
+      "descriptionKey": "process.steps.idea.description"
+    },
+    {
+      "id": "prototype",
+      "titleKey": "process.steps.prototype.title",
+      "descriptionKey": "process.steps.prototype.description"
+    },
+    {
+      "id": "test",
+      "titleKey": "process.steps.test.title",
+      "descriptionKey": "process.steps.test.description"
+    },
+    {
+      "id": "launch",
+      "titleKey": "process.steps.launch.title",
+      "descriptionKey": "process.steps.launch.description"
+    },
+    {
+      "id": "evolution",
+      "titleKey": "process.steps.evolution.title",
+      "descriptionKey": "process.steps.evolution.description"
+    }
+  ],
+  "roadmap": [
+    {
+      "id": "2026-party",
+      "year": 2026,
+      "labelKey": "roadmap.items.party",
+      "status": "planned"
+    },
+    {
+      "id": "2026-daily",
+      "year": 2026,
+      "labelKey": "roadmap.items.daily",
+      "status": "planned"
+    },
+    {
+      "id": "2026-sports",
+      "year": 2026,
+      "labelKey": "roadmap.items.sports",
+      "status": "planned"
+    },
+    {
+      "id": "2027-coming-soon",
+      "year": 2027,
+      "labelKey": "roadmap.items.comingSoon",
+      "status": "coming-soon"
+    }
+  ]
+}

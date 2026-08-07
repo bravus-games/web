@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#F5F7FA"/>
+  <rect x="90" y="140" width="620" height="520" rx="28" fill="#FFFFFF"/>
+  <rect x="90" y="140" width="620" height="520" rx="28" fill="none" stroke="#2F6BFF" stroke-width="10"/>
+  <rect x="160" y="240" width="380" height="28" rx="8" fill="#0B1020" opacity="0.85"/>
+  <rect x="160" y="300" width="480" height="18" rx="6" fill="#667085" opacity="0.35"/>
+  <rect x="160" y="340" width="420" height="18" rx="6" fill="#667085" opacity="0.25"/>
+  <rect x="160" y="420" width="200" height="200" fill="#00C8FF"/>
+  <polygon points="420,420 620,420 620,620" fill="#2F6BFF"/>
+  <circle cx="560" cy="280" r="36" fill="#0B1020"/>
+  <text x="90" y="900" font-family="Sora, Arial, sans-serif" font-size="40" font-weight="700" fill="#0B1020" letter-spacing="2">COARTADA</text>
+</svg>

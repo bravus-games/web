@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "title": "Bravus Games — Juegos móviles que apetece volver a jugar",
+    "description": "Estudio independiente de videojuegos móviles. Creamos juegos simples, accesibles y altamente rejugables: Party, Daily y Sports.",
+    "ogTitle": "Bravus Games",
+    "ogDescription": "Creamos juegos móviles que siempre apetece volver a jugar."
+  },
+  "nav": {
+    "games": "Juegos",
+    "studio": "Estudio",
+    "contact": "Contacto",
+    "seeGames": "Ver nuestros juegos"
+  },
+  "hero": {
+    "title": "Creamos juegos que merece la pena volver a abrir.",
+    "subtitle": "Juegos móviles simples, adictivos y memorables para millones de personas en todo el mundo.",
+    "cta": "Ver nuestros juegos",
+    "scroll": "Desliza para descubrir",
+    "titleBefore": "Creamos juegos que merece la pena ",
+    "titleHighlight": "volver a abrir.",
+    "titleLine1": "Creamos juegos",
+    "titleLine2": "que merece la pena",
+    "titleLine2a": "que merece",
+    "titleLine2b": "la pena"
+  },
+  "games": {
+    "title": "Nuestros juegos",
+    "viewAll": "Ver todos los juegos",
+    "available": "Disponible",
+    "comingSoon": "Próximamente",
+    "googlePlay": "Disponible en Google Play",
+    "categories": {
+      "party": {
+        "name": "Bravus Party",
+        "short": "Party",
+        "description": "Juegos sociales para jugar en grupo."
+      },
+      "daily": {
+        "name": "Bravus Daily",
+        "short": "Daily",
+        "description": "Retos diarios cortos y claros."
+      },
+      "sports": {
+        "name": "Bravus Sports",
+        "short": "Sports",
+        "description": "Competición y emoción deportiva."
+      }
+    },
+    "items": {
+      "elImpostor": "El Impostor",
+      "laMayoria": "La Mayoría",
+      "laCoartada": "La Coartada",
+      "castronegro": "Castronegro",
+      "elOrden": "El Orden",
+      "cercaCerca": "Cerca, Cerca",
+      "palabraOculta": "Palabra Oculta",
+      "comboDiario": "Combo Diario",
+      "tipo7a0": "Tipo 7a0",
+      "copero": "Copero",
+      "golazo": "Golazo",
+      "managerPro": "Manager Pro"
+    }
+  },
+  "manifesto": {
+    "line1": "Un gran juego se siente,",
+    "line2": "no se explica.",
+    "items": {
+      "simple": {
+        "title": "Simple",
+        "description": "Se entiende en segundos."
+      },
+      "fun": {
+        "title": "Divertido",
+        "description": "Siempre apetece otra partida."
+      },
+      "memorable": {
+        "title": "Memorable",
+        "description": "Quieres volver mañana."
+      }
+    }
+  },
+  "about": {
+    "label": "Sobre Bravus",
+    "title": "Somos un estudio independiente con ambición global.",
+    "body": "Creamos juegos móviles simples, accesibles y altamente rejugables.\n\nPocos títulos. Mucha exigencia. Para jugadores de todo el mundo."
+  },
+  "footer": {
+    "closingBefore": "Creamos juegos para volver",
+    "closingHighlight": "mañana.",
+    "tagline": "Juegos móviles que apetece volver a jugar.",
+    "games": "Juegos",
+    "studio": "Estudio",
+    "contact": "Contacto",
+    "legal": "Legal",
+    "socialLabel": "Síguenos",
+    "navLabel": "Navegación",
+    "rights": "Bravus Games. Todos los derechos reservados.",
+    "email": "hello@bravus.games",
+    "social": {
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "youtube": "YouTube",
+      "linkedin": "LinkedIn",
+      "x": "X"
+    },
+    "links": {
+      "legalNotice": "Aviso Legal",
+      "privacy": "Política de Privacidad",
+      "terms": "Términos y Condiciones",
+      "cookies": "Política de Cookies",
+      "support": "Soporte"
+    }
+  },
+  "legal": {
+    "legalNotice": {
+      "title": "Aviso Legal",
+      "updated": "Última actualización: agosto 2026",
+      "sections": [
+        {
+          "title": "1. Datos identificativos",
+          "body": "En cumplimiento de la normativa aplicable, se informa de que el presente sitio web es operado por Bravus Games (en adelante, \"Bravus Games\"). Para cualquier consulta relacionada con este aviso legal, puedes contactarnos en hello@bravus.games."
+        },
+        {
+          "title": "2. Objeto",
+          "body": "Este sitio web tiene como finalidad presentar información corporativa y de producto sobre Bravus Games, sus juegos móviles y canales de contacto. El acceso y uso del sitio implica la aceptación de las condiciones aquí descritas."
+        },
+        {
+          "title": "3. Propiedad intelectual e industrial",
+          "body": "Todos los contenidos de este sitio web —incluyendo textos, diseños, logotipos, iconos, imágenes, software y marcas— son propiedad de Bravus Games o de terceros que han autorizado su uso. Queda prohibida su reproducción, distribución o modificación sin autorización previa por escrito."
+        },
+        {
+          "title": "4. Condiciones de uso",
+          "body": "El usuario se compromete a utilizar el sitio de forma lícita, respetuosa y conforme a la legislación vigente. Queda prohibido el uso del sitio con fines fraudulentos, lesivos o que puedan afectar al correcto funcionamiento del servicio."
+        },
+        {
+          "title": "5. Limitación de responsabilidad",
+          "body": "Bravus Games realiza esfuerzos razonables para mantener la información actualizada y el sitio operativo. No obstante, no garantiza la ausencia de errores, interrupciones o inexactitudes, y no será responsable de daños derivados del uso o imposibilidad de uso del sitio, en la medida permitida por la ley."
+        },
+        {
+          "title": "6. Enlaces a terceros",
+          "body": "Este sitio puede incluir enlaces a tiendas de aplicaciones u otros sitios de terceros. Bravus Games no controla ni asume responsabilidad por el contenido, políticas o prácticas de dichos sitios externos."
+        },
+        {
+          "title": "7. Legislación aplicable",
+          "body": "El presente aviso legal se rige por la legislación española. Para la resolución de controversias, las partes se someten a los juzgados y tribunales competentes conforme a la normativa aplicable."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de Privacidad",
+      "updated": "Última actualización: agosto 2026",
+      "sections": [
+        {
+          "title": "1. Responsable del tratamiento",
+          "body": "Bravus Games es el responsable del tratamiento de los datos personales recogidos a través de este sitio web y, en su caso, de nuestras aplicaciones móviles. Contacto: hello@bravus.games."
+        },
+        {
+          "title": "2. Datos que podemos recoger",
+          "body": "Podemos tratar datos de contacto facilitados voluntariamente (nombre, email y mensaje) a través del formulario de contacto. En nuestras aplicaciones, y de conformidad con las políticas de Google Play y App Store, también podemos tratar datos técnicos y de uso necesarios para el funcionamiento, analítica agregada, prevención de fraude y mejora del producto, siempre con base legal adecuada."
+        },
+        {
+          "title": "3. Finalidades del tratamiento",
+          "body": "Tratamos los datos para: responder a solicitudes de contacto; prestar y mejorar nuestros servicios y juegos; cumplir obligaciones legales; analizar el rendimiento de forma agregada; y, cuando proceda, gestionar comunicaciones relacionadas con soporte."
+        },
+        {
+          "title": "4. Base jurídica",
+          "body": "El tratamiento se basa en el consentimiento del interesado cuando envía un formulario, en la ejecución de medidas precontractuales o contractuales cuando corresponda, y en el interés legítimo de Bravus Games para mejorar la seguridad y la calidad del servicio, siempre respetando tus derechos."
+        },
+        {
+          "title": "5. Conservación",
+          "body": "Conservaremos los datos solo durante el tiempo necesario para cumplir la finalidad para la que fueron recogidos y, posteriormente, durante los plazos legalmente exigibles."
+        },
+        {
+          "title": "6. Destinatarios y encargados",
+          "body": "No vendemos datos personales. Podemos compartir información con proveedores de servicios que nos ayudan a operar la web o las apps (por ejemplo, hosting, email o analítica), bajo acuerdos de confidencialidad y tratamiento de datos cuando corresponda. También podemos comunicar datos a autoridades cuando exista obligación legal."
+        },
+        {
+          "title": "7. Transferencias internacionales",
+          "body": "Si algún proveedor trata datos fuera del Espacio Económico Europeo, adoptaremos las garantías adecuadas previstas por la normativa aplicable (como cláusulas contractuales tipo)."
+        },
+        {
+          "title": "8. Derechos de las personas usuarias",
+          "body": "Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, así como retirar el consentimiento cuando el tratamiento se base en él, escribiendo a hello@bravus.games. También puedes presentar una reclamación ante la autoridad de control competente."
+        },
+        {
+          "title": "9. Menores",
+          "body": "Nuestros servicios están dirigidos a un público general. Si detectamos datos de menores recogidos sin la autorización correspondiente, procederemos a eliminarlos. Los padres o tutores pueden contactarnos para solicitar la eliminación de dichos datos."
+        },
+        {
+          "title": "10. Seguridad",
+          "body": "Aplicamos medidas técnicas y organizativas razonables para proteger los datos personales frente a accesos no autorizados, pérdida o alteración. Ningún sistema es completamente seguro; te recomendamos no enviarnos información sensible innecesaria."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Términos y Condiciones",
+      "updated": "Última actualización: agosto 2026",
+      "sections": [
+        {
+          "title": "1. Aceptación",
+          "body": "Al acceder a este sitio web o utilizar nuestras aplicaciones, aceptas estos Términos y Condiciones. Si no estás de acuerdo, te pedimos que no utilices nuestros servicios."
+        },
+        {
+          "title": "2. Descripción del servicio",
+          "body": "Bravus Games desarrolla y publica juegos móviles y mantiene este sitio informativo. Las funcionalidades de cada juego pueden variar y se describen en las fichas correspondientes de Google Play y App Store."
+        },
+        {
+          "title": "3. Licencia de uso",
+          "body": "Te concedemos una licencia limitada, no exclusiva, intransferible y revocable para usar nuestras apps conforme a estos términos y a las condiciones de las tiendas de aplicaciones. No adquieres propiedad sobre el software ni sobre el contenido de Bravus Games."
+        },
+        {
+          "title": "4. Cuentas y conducta",
+          "body": "Si un juego permite crear cuenta o identificarte, eres responsable de la información que facilitas y del uso de tu cuenta. Queda prohibido el uso abusivo, trampas, ingeniería inversa no autorizada, acoso u otras conductas que perjudiquen a otros jugadores o a Bravus Games."
+        },
+        {
+          "title": "5. Compras y contenido digital",
+          "body": "Algunos juegos pueden incluir compras dentro de la aplicación. Dichas transacciones se gestionan a través de Google Play o App Store y están sujetas a sus términos. Salvo obligación legal o política de la tienda aplicable, las compras digitales pueden no ser reembolsables."
+        },
+        {
+          "title": "6. Contenido generado por usuarios",
+          "body": "Si envías comentarios, sugerencias o contenido a través de canales de contacto o soporte, nos autorizas a utilizarlo para mejorar nuestros productos, sin obligación de compensación, siempre que no se trate de datos personales protegidos."
+        },
+        {
+          "title": "7. Disponibilidad y cambios",
+          "body": "Podemos modificar, suspender o discontinuar funciones, juegos o el propio sitio web cuando sea necesario por razones técnicas, comerciales o legales. Intentaremos comunicar cambios relevantes cuando sea razonable."
+        },
+        {
+          "title": "8. Exención de garantías",
+          "body": "Los servicios se proporcionan \"tal cual\" y \"según disponibilidad\", en la medida permitida por la ley. No garantizamos que el servicio esté libre de errores o interrupciones en todo momento."
+        },
+        {
+          "title": "9. Limitación de responsabilidad",
+          "body": "En la máxima medida permitida por la ley aplicable, Bravus Games no será responsable de daños indirectos, lucro cesante o pérdida de datos derivados del uso de nuestros servicios."
+        },
+        {
+          "title": "10. Contacto",
+          "body": "Para dudas sobre estos términos, puedes escribirnos a hello@bravus.games o utilizar la página de Soporte."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "updated": "Última actualización: agosto 2026",
+      "sections": [
+        {
+          "title": "1. Qué son las cookies",
+          "body": "Las cookies son pequeños archivos que se almacenan en tu dispositivo cuando visitas un sitio web. Permiten recordar preferencias, entender el uso del sitio y mejorar la experiencia."
+        },
+        {
+          "title": "2. Cookies que utilizamos",
+          "body": "En esta fase, el sitio de Bravus Games puede utilizar cookies técnicas necesarias para el funcionamiento básico (por ejemplo, recordar el idioma seleccionado). Si en el futuro incorporamos cookies analíticas o de terceros, actualizaríamos esta política y, cuando proceda, solicitaríamos tu consentimiento."
+        },
+        {
+          "title": "3. Base legal",
+          "body": "Las cookies estrictamente necesarias se utilizan sobre la base del interés legítimo en prestar el servicio solicitado. Las cookies no esenciales, cuando existan, se basarán en tu consentimiento."
+        },
+        {
+          "title": "4. Cómo gestionar las cookies",
+          "body": "Puedes configurar tu navegador para rechazar o eliminar cookies. Ten en cuenta que desactivar ciertas cookies puede afectar a la funcionalidad del sitio (por ejemplo, la preferencia de idioma)."
+        },
+        {
+          "title": "5. Actualizaciones",
+          "body": "Podemos actualizar esta Política de Cookies para reflejar cambios técnicos o legales. La fecha de última actualización aparecerá al inicio de esta página."
+        }
+      ]
+    },
+    "support": {
+      "title": "Soporte",
+      "updated": "Última actualización: agosto 2026",
+      "sections": [
+        {
+          "title": "1. Cómo contactar con soporte",
+          "body": "Si necesitas ayuda con alguno de nuestros juegos o con este sitio web, escríbenos a hello@bravus.games o utiliza el formulario de contacto. Procura incluir el nombre del juego, el dispositivo, el sistema operativo y una descripción clara del problema."
+        },
+        {
+          "title": "2. Tiempos de respuesta",
+          "body": "Nuestro objetivo es responder en un plazo razonable. En periodos de lanzamiento o alta demanda, la respuesta puede tardar un poco más."
+        },
+        {
+          "title": "3. Compras y reembolsos",
+          "body": "Las compras dentro de la app se gestionan a través de Google Play o App Store. Para solicitudes de reembolso, debes utilizar los canales oficiales de la tienda correspondiente, además de contactarnos si necesitas asistencia adicional."
+        },
+        {
+          "title": "4. Privacidad y seguridad de la cuenta",
+          "body": "No te pediremos contraseñas por email. Si crees que tu cuenta o dispositivo está comprometido, actualiza tus credenciales y contacta con nosotros con la mayor brevedad posible."
+        },
+        {
+          "title": "5. Reportes de contenido o conducta",
+          "body": "Si detectas un fallo grave, contenido inapropiado o un comportamiento abusivo relacionado con nuestros juegos, indícanoslo con capturas o detalles relevantes para que podamos revisarlo."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#0B1020"/>
+  <rect x="0" y="0" width="800" height="280" fill="#2F6BFF"/>
+  <text x="400" y="560" text-anchor="middle" font-family="Sora, Arial, sans-serif" font-size="380" font-weight="700" fill="#FFFFFF">7</text>
+  <text x="400" y="680" text-anchor="middle" font-family="Sora, Arial, sans-serif" font-size="72" font-weight="600" fill="#00C8FF" letter-spacing="8">a0</text>
+  <rect x="200" y="740" width="400" height="10" fill="#2F6BFF"/>
+  <text x="80" y="920" font-family="Sora, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" letter-spacing="4" opacity="0.85">TIPO 7a0</text>
+</svg>

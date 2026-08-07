@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <ellipse cx="60" cy="110" rx="34" ry="7" fill="#111111" opacity="0.08"/>
+  <circle cx="60" cy="56" r="44" fill="#00C8FF"/>
+  <circle cx="60" cy="56" r="30" fill="#2F6BFF"/>
+  <text x="60" y="66" text-anchor="middle" font-family="Sora,Arial,sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">★</text>
+</svg>
