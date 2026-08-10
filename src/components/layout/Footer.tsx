@@ -4,6 +4,7 @@ import { Instagram, Linkedin, Youtube } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import type { Locale } from "@/i18n/config";
+import { getLegalPath } from "@/i18n/legal-paths";
 
 interface FooterProps {
   locale: Locale;
@@ -34,11 +35,18 @@ export function Footer({ locale, dictionary }: FooterProps) {
   ];
 
   const legalLinks = [
-    { href: `/${locale}/aviso-legal`, label: dictionary.footer.links.legalNotice },
-    { href: `/${locale}/privacidad`, label: dictionary.footer.links.privacy },
-    { href: `/${locale}/terminos`, label: dictionary.footer.links.terms },
-    { href: `/${locale}/cookies`, label: dictionary.footer.links.cookies },
-    { href: `/${locale}/soporte`, label: dictionary.footer.links.support },
+    {
+      href: getLegalPath(locale, "legalNotice"),
+      label: dictionary.footer.links.legalNotice,
+    },
+    {
+      href: getLegalPath(locale, "privacy"),
+      label: dictionary.footer.links.privacy,
+    },
+    {
+      href: getLegalPath(locale, "support"),
+      label: dictionary.footer.links.support,
+    },
   ];
 
   const social = [
@@ -50,7 +58,7 @@ export function Footer({ locale, dictionary }: FooterProps) {
   ];
 
   return (
-    <footer id="contacto" className="bg-footer text-white">
+    <footer className="bg-footer text-white">
       <Container className="pt-12 pb-8 sm:pt-16 lg:pt-[88px] lg:pb-10">
         <h2 className="font-display max-w-[18ch] font-bold leading-[1.02] tracking-[-0.04em] text-[clamp(40px,5vw,68px)]">
           <span className="block">{dictionary.footer.closingBefore}</span>

@@ -63,6 +63,10 @@ export type Dictionary = {
     title: string;
     body: string;
   };
+  contact: {
+    title: string;
+    body: string;
+  };
   footer: {
     closingBefore: string;
     closingHighlight: string;

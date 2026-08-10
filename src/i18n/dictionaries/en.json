@@ -12,15 +12,15 @@
     "seeGames": "See our games"
   },
   "hero": {
-    "title": "We create games worth opening again.",
-    "subtitle": "Simple, addictive, memorable mobile games for millions of people around the world.",
-    "cta": "See our games",
+    "title": "You come for one game. You stay for the next.",
+    "subtitle": "We make mobile games that are easy to pick up, hard to put down, and built to keep you coming back.",
+    "cta": "Explore our games",
     "scroll": "Scroll to explore",
-    "titleBefore": "We create games worth ",
-    "titleHighlight": "opening again.",
-    "titleLine1": "We create games",
-    "titleLine2": "worth",
-    "titleLine2a": "worth",
+    "titleBefore": "You come for one game. ",
+    "titleHighlight": "You stay for the next.",
+    "titleLine1": "You come for one game.",
+    "titleLine2": "",
+    "titleLine2a": "",
     "titleLine2b": ""
   },
   "games": {
@@ -66,26 +66,26 @@
     "line2": "not explained.",
     "items": {
       "simple": {
-        "title": "Simple",
-        "description": "Understood in seconds."
+        "title": "Easy to pick up",
+        "description": "No twenty-screen tutorial needed. You’re having fun in seconds."
       },
       "fun": {
-        "title": "Fun",
-        "description": "You always want another round."
+        "title": "Hard to put down",
+        "description": "Every game ends with one very good reason to start another."
       },
       "memorable": {
-        "title": "Memorable",
-        "description": "You’ll want to come back tomorrow."
+        "title": "Impossible to forget",
+        "description": "The best games don’t take up your time. They earn a place in it."
       }
     }
   },
   "about": {
     "label": "About Bravus",
-    "title": "An independent studio with global ambition.",
-    "body": "We craft simple, accessible, highly replayable mobile games.\n\nFewer titles. Higher standards. For players everywhere."
+    "title": "We don’t make games just to make games.",
+    "body": "At Bravus, we’re after that hard-to-explain mix of a great idea, flawless execution and the instant urge to play one more game. We’re small, independent and pretty demanding about what we put out into the world."
   },
   "footer": {
-    "closingBefore": "We make games you’ll open again",
+    "closingBefore": "We make games worth coming back to",
     "closingHighlight": "tomorrow.",
     "tagline": "Mobile games you’ll want to play again.",
     "games": "Games",
@@ -95,7 +95,7 @@
     "socialLabel": "Follow us",
     "navLabel": "Navigation",
     "rights": "Bravus Games. All rights reserved.",
-    "email": "hello@bravus.games",
+    "email": "hello@bravusgames.com",
     "social": {
       "instagram": "Instagram",
       "tiktok": "TikTok",
@@ -105,7 +105,7 @@
     },
     "links": {
       "legalNotice": "Legal Notice",
-      "privacy": "Privacy Policy",
+      "privacy": "Privacy",
       "terms": "Terms & Conditions",
       "cookies": "Cookie Policy",
       "support": "Support"
@@ -118,7 +118,7 @@
       "sections": [
         {
           "title": "1. Identifying information",
-          "body": "In compliance with applicable regulations, this website is operated by Bravus Games (\"Bravus Games\"). For any inquiry related to this legal notice, contact us at hello@bravus.games."
+          "body": "In compliance with applicable regulations, this website is operated by Bravus Games (\"Bravus Games\"). For any inquiry related to this legal notice, contact us at hello@bravusgames.com."
         },
         {
           "title": "2. Purpose",
@@ -152,7 +152,7 @@
       "sections": [
         {
           "title": "1. Data controller",
-          "body": "Bravus Games is the controller of personal data collected through this website and, where applicable, our mobile applications. Contact: hello@bravus.games."
+          "body": "Bravus Games is the controller of personal data collected through this website and, where applicable, our mobile applications. Contact: hello@bravusgames.com."
         },
         {
           "title": "2. Data we may collect",
@@ -180,7 +180,7 @@
         },
         {
           "title": "8. Your rights",
-          "body": "You may exercise your rights of access, rectification, erasure, objection, restriction, and portability, and withdraw consent where processing is based on it, by writing to hello@bravus.games. You may also lodge a complaint with the competent supervisory authority."
+          "body": "You may exercise your rights of access, rectification, erasure, objection, restriction, and portability, and withdraw consent where processing is based on it, by writing to hello@bravusgames.com. You may also lodge a complaint with the competent supervisory authority."
         },
         {
           "title": "9. Children",
@@ -234,7 +234,7 @@
         },
         {
           "title": "10. Contact",
-          "body": "For questions about these terms, email hello@bravus.games or use the Support page."
+          "body": "For questions about these terms, email hello@bravusgames.com or use the Support page."
         }
       ]
     },
@@ -270,7 +270,7 @@
       "sections": [
         {
           "title": "1. How to contact support",
-          "body": "If you need help with one of our games or this website, email hello@bravus.games or use the contact form. Please include the game name, device, operating system, and a clear description of the issue."
+          "body": "If you need help with one of our games or this website, email hello@bravusgames.com or use the contact form. Please include the game name, device, operating system, and a clear description of the issue."
         },
         {
           "title": "2. Response times",
@@ -290,5 +290,9 @@
         }
       ]
     }
+  },
+  "contact": {
+    "title": "Let’s talk",
+    "body": "Got something to tell us? Drop us a line."
   }
 }

@@ -1,6 +1,6 @@
-import { createLegalPage } from "@/lib/legal-page";
+import { createLegacyLegalPage } from "@/lib/legacy-legal-page";
 
-const { Page, generateMetadata } = createLegalPage("cookies");
+const { Page, generateMetadata } = createLegacyLegalPage("cookies");
 
 export { generateMetadata };
 export default Page;

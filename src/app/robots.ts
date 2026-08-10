@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://bravus.games/sitemap.xml",
+    sitemap: "https://www.bravusgames.com/sitemap.xml",
   };
 }

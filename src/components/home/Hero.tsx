@@ -12,6 +12,11 @@ interface HeroProps {
 }
 
 export function Hero({ dictionary }: HeroProps) {
+  const hasSecondaryLine =
+    Boolean(dictionary.hero.titleLine2) ||
+    Boolean(dictionary.hero.titleLine2a) ||
+    Boolean(dictionary.hero.titleLine2b);
+
   return (
     <section className="relative overflow-hidden bg-surface">
       <Container className="flex flex-col justify-center py-8 sm:py-10 lg:min-h-[calc(100svh-84px)] lg:max-h-[880px] lg:py-6">
@@ -20,16 +25,24 @@ export function Hero({ dictionary }: HeroProps) {
             <FadeIn immediate>
               <h1 className="font-display font-bold text-ink text-[clamp(40px,11vw,50px)] leading-[0.96] tracking-[-0.045em] sm:text-[clamp(50px,6vw,64px)] lg:text-[clamp(64px,5.4vw,88px)]">
                 <span className="block">{dictionary.hero.titleLine1}</span>
-                <span className="block sm:hidden">
-                  {dictionary.hero.titleLine2a}
-                  {dictionary.hero.titleLine2b ? (
-                    <>
-                      <br />
-                      {dictionary.hero.titleLine2b}
-                    </>
-                  ) : null}
-                </span>
-                <span className="hidden sm:block">{dictionary.hero.titleLine2}</span>
+                {hasSecondaryLine ? (
+                  <>
+                    <span className="block sm:hidden">
+                      {dictionary.hero.titleLine2a}
+                      {dictionary.hero.titleLine2b ? (
+                        <>
+                          <br />
+                          {dictionary.hero.titleLine2b}
+                        </>
+                      ) : null}
+                    </span>
+                    {dictionary.hero.titleLine2 ? (
+                      <span className="hidden sm:block">
+                        {dictionary.hero.titleLine2}
+                      </span>
+                    ) : null}
+                  </>
+                ) : null}
                 <span className="block text-brand">
                   {dictionary.hero.titleHighlight}
                 </span>

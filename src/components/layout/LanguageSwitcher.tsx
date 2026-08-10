@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { localeLabels, locales, type Locale } from "@/i18n/config";
+import { getLocalizedLegalPath } from "@/i18n/legal-paths";
 import { cn } from "@/lib/utils";
 
 interface LanguageSwitcherProps {
@@ -13,6 +14,9 @@ export function LanguageSwitcher({ locale }: LanguageSwitcherProps) {
   const pathname = usePathname();
 
   const getLocalizedPath = (nextLocale: Locale) => {
+    const legalPath = getLocalizedLegalPath(pathname, nextLocale);
+    if (legalPath) return legalPath;
+
     const segments = pathname.split("/");
     segments[1] = nextLocale;
     return segments.join("/") || `/${nextLocale}`;

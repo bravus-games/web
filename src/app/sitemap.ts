@@ -1,28 +1,29 @@
 import type { MetadataRoute } from "next";
-import { locales } from "@/i18n/config";
+import { locales, type Locale } from "@/i18n/config";
+import { getLegalPath } from "@/i18n/legal-paths";
 import { games } from "@/lib/games";
 
-const siteUrl = "https://bravus.games";
+const siteUrl = "https://www.bravusgames.com";
 
-const staticPaths = [
-  "",
-  "/aviso-legal",
-  "/privacidad",
-  "/terminos",
-  "/cookies",
-  "/soporte",
-];
+const legalKeys = ["legalNotice", "privacy", "support"] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
 
   for (const locale of locales) {
-    for (const path of staticPaths) {
+    entries.push({
+      url: `${siteUrl}/${locale}`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 1,
+    });
+
+    for (const key of legalKeys) {
       entries.push({
-        url: `${siteUrl}/${locale}${path}`,
+        url: `${siteUrl}${getLegalPath(locale as Locale, key)}`,
         lastModified: new Date(),
-        changeFrequency: path === "" ? "weekly" : "monthly",
-        priority: path === "" ? 1 : 0.4,
+        changeFrequency: "monthly",
+        priority: 0.4,
       });
     }
 

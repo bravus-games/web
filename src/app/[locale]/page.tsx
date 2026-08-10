@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { About } from "@/components/home/About";
+import { Contact } from "@/components/home/Contact";
 import { GamesSection } from "@/components/home/Games";
 import { Hero } from "@/components/home/Hero";
 import { Manifesto } from "@/components/home/Manifesto";
@@ -23,6 +24,7 @@ export default async function HomePage({
       <GamesSection locale={locale} dictionary={dictionary} />
       <Manifesto dictionary={dictionary} />
       <About dictionary={dictionary} />
+      <Contact dictionary={dictionary} />
     </main>
   );
 }

@@ -12,16 +12,16 @@
     "seeGames": "Ver nuestros juegos"
   },
   "hero": {
-    "title": "Creamos juegos que merece la pena volver a abrir.",
-    "subtitle": "Juegos móviles simples, adictivos y memorables para millones de personas en todo el mundo.",
-    "cta": "Ver nuestros juegos",
+    "title": "Entras por una partida. Te quedas por la siguiente.",
+    "subtitle": "Creamos juegos móviles fáciles de empezar, difíciles de soltar y hechos para que siempre apetezca volver.",
+    "cta": "Explora nuestros juegos",
     "scroll": "Desliza para descubrir",
-    "titleBefore": "Creamos juegos que merece la pena ",
-    "titleHighlight": "volver a abrir.",
-    "titleLine1": "Creamos juegos",
-    "titleLine2": "que merece la pena",
-    "titleLine2a": "que merece",
-    "titleLine2b": "la pena"
+    "titleBefore": "Entras por una partida. ",
+    "titleHighlight": "Te quedas por la siguiente.",
+    "titleLine1": "Entras por una partida.",
+    "titleLine2": "",
+    "titleLine2a": "",
+    "titleLine2b": ""
   },
   "games": {
     "title": "Nuestros juegos",
@@ -66,23 +66,23 @@
     "line2": "no se explica.",
     "items": {
       "simple": {
-        "title": "Simple",
-        "description": "Se entiende en segundos."
+        "title": "Fácil de pillar",
+        "description": "No necesitas instrucciones de veinte pantallas para empezar a divertirte."
       },
       "fun": {
-        "title": "Divertido",
-        "description": "Siempre apetece otra partida."
+        "title": "Difícil de dejar",
+        "description": "Cada partida termina con una excelente razón para empezar la siguiente."
       },
       "memorable": {
-        "title": "Memorable",
-        "description": "Quieres volver mañana."
+        "title": "Imposible de olvidar",
+        "description": "Los mejores juegos no ocupan tu tiempo. Se ganan un hueco en él."
       }
     }
   },
   "about": {
     "label": "Sobre Bravus",
-    "title": "Somos un estudio independiente con ambición global.",
-    "body": "Creamos juegos móviles simples, accesibles y altamente rejugables.\n\nPocos títulos. Mucha exigencia. Para jugadores de todo el mundo."
+    "title": "No hacemos juegos por hacer juegos.",
+    "body": "En Bravus buscamos esa mezcla difícil de explicar entre una buena idea, una ejecución impecable y las ganas inmediatas de echar otra partida. Somos pequeños, independientes y bastante exigentes con lo que publicamos."
   },
   "footer": {
     "closingBefore": "Creamos juegos para volver",
@@ -95,7 +95,7 @@
     "socialLabel": "Síguenos",
     "navLabel": "Navegación",
     "rights": "Bravus Games. Todos los derechos reservados.",
-    "email": "hello@bravus.games",
+    "email": "hello@bravusgames.com",
     "social": {
       "instagram": "Instagram",
       "tiktok": "TikTok",
@@ -105,7 +105,7 @@
     },
     "links": {
       "legalNotice": "Aviso Legal",
-      "privacy": "Política de Privacidad",
+      "privacy": "Privacidad",
       "terms": "Términos y Condiciones",
       "cookies": "Política de Cookies",
       "support": "Soporte"
@@ -118,7 +118,7 @@
       "sections": [
         {
           "title": "1. Datos identificativos",
-          "body": "En cumplimiento de la normativa aplicable, se informa de que el presente sitio web es operado por Bravus Games (en adelante, \"Bravus Games\"). Para cualquier consulta relacionada con este aviso legal, puedes contactarnos en hello@bravus.games."
+          "body": "En cumplimiento de la normativa aplicable, se informa de que el presente sitio web es operado por Bravus Games (en adelante, \"Bravus Games\"). Para cualquier consulta relacionada con este aviso legal, puedes contactarnos en hello@bravusgames.com."
         },
         {
           "title": "2. Objeto",
@@ -152,7 +152,7 @@
       "sections": [
         {
           "title": "1. Responsable del tratamiento",
-          "body": "Bravus Games es el responsable del tratamiento de los datos personales recogidos a través de este sitio web y, en su caso, de nuestras aplicaciones móviles. Contacto: hello@bravus.games."
+          "body": "Bravus Games es el responsable del tratamiento de los datos personales recogidos a través de este sitio web y, en su caso, de nuestras aplicaciones móviles. Contacto: hello@bravusgames.com."
         },
         {
           "title": "2. Datos que podemos recoger",
@@ -180,7 +180,7 @@
         },
         {
           "title": "8. Derechos de las personas usuarias",
-          "body": "Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, así como retirar el consentimiento cuando el tratamiento se base en él, escribiendo a hello@bravus.games. También puedes presentar una reclamación ante la autoridad de control competente."
+          "body": "Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, así como retirar el consentimiento cuando el tratamiento se base en él, escribiendo a hello@bravusgames.com. También puedes presentar una reclamación ante la autoridad de control competente."
         },
         {
           "title": "9. Menores",
@@ -234,7 +234,7 @@
         },
         {
           "title": "10. Contacto",
-          "body": "Para dudas sobre estos términos, puedes escribirnos a hello@bravus.games o utilizar la página de Soporte."
+          "body": "Para dudas sobre estos términos, puedes escribirnos a hello@bravusgames.com o utilizar la página de Soporte."
         }
       ]
     },
@@ -270,7 +270,7 @@
       "sections": [
         {
           "title": "1. Cómo contactar con soporte",
-          "body": "Si necesitas ayuda con alguno de nuestros juegos o con este sitio web, escríbenos a hello@bravus.games o utiliza el formulario de contacto. Procura incluir el nombre del juego, el dispositivo, el sistema operativo y una descripción clara del problema."
+          "body": "Si necesitas ayuda con alguno de nuestros juegos o con este sitio web, escríbenos a hello@bravusgames.com o utiliza el formulario de contacto. Procura incluir el nombre del juego, el dispositivo, el sistema operativo y una descripción clara del problema."
         },
         {
           "title": "2. Tiempos de respuesta",
@@ -290,5 +290,9 @@
         }
       ]
     }
+  },
+  "contact": {
+    "title": "Hablemos",
+    "body": "¿Tienes algo que contarnos? Escríbenos."
   }
 }
