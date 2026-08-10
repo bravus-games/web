@@ -8,6 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { categories, games, getGameBySlug } from "@/lib/games";
+import { absoluteUrl } from "@/lib/site";
 import { t } from "@/lib/utils";
 
 export function generateStaticParams() {
@@ -29,13 +30,23 @@ export async function generateMetadata({
 
   const dictionary = await getDictionary(localeParam);
   const name = t(dictionary, game.nameKey);
+  const path = `/${localeParam}/juegos/${slug}`;
 
   return {
     title: name,
     description: `${name} — Bravus Games`,
+    alternates: {
+      canonical: absoluteUrl(path),
+      languages: {
+        es: absoluteUrl(`/es/juegos/${slug}`),
+        en: absoluteUrl(`/en/juegos/${slug}`),
+        "x-default": absoluteUrl(`/es/juegos/${slug}`),
+      },
+    },
     openGraph: {
       title: name,
       description: `${name} — Bravus Games`,
+      url: absoluteUrl(path),
       images: [game.image],
     },
   };

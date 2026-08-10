@@ -5,6 +5,7 @@ import { getLegalDocument } from "@/content/legal";
 import type { LegalKey } from "@/content/legal/types";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getLegalPath, type LegalSlug } from "@/i18n/legal-paths";
+import { absoluteUrl } from "@/lib/site";
 
 export function createLegalPage(legalKey: LegalKey, expectedSlug: LegalSlug) {
   async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -42,17 +43,17 @@ export function createLegalPage(legalKey: LegalKey, expectedSlug: LegalSlug) {
       },
       description: document.metaDescription,
       alternates: {
-        canonical: `https://www.bravusgames.com${path}`,
+        canonical: absoluteUrl(path),
         languages: {
-          es: `https://www.bravusgames.com${getLegalPath("es", legalKey)}`,
-          en: `https://www.bravusgames.com${getLegalPath("en", legalKey)}`,
-          "x-default": `https://www.bravusgames.com${getLegalPath("es", legalKey)}`,
+          es: absoluteUrl(getLegalPath("es", legalKey)),
+          en: absoluteUrl(getLegalPath("en", legalKey)),
+          "x-default": absoluteUrl(getLegalPath("es", legalKey)),
         },
       },
       openGraph: {
         title: `${document.title} | Bravus Games`,
         description: document.metaDescription,
-        url: `https://www.bravusgames.com${path}`,
+        url: absoluteUrl(path),
         locale: locale === "es" ? "es_ES" : "en_GB",
         alternateLocale: alternateLocale === "es" ? "es_ES" : "en_GB",
       },

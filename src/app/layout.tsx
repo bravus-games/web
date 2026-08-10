@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Sora } from "next/font/google";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const sora = Sora({
@@ -10,7 +11,7 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bravus.games"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Bravus Games",
     template: "%s · Bravus Games",

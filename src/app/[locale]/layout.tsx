@@ -5,6 +5,7 @@ import { Header } from "@/components/layout/Header";
 import { DocumentLang } from "@/components/shared/DocumentLang";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { isLocale, locales, type Locale } from "@/i18n/config";
+import { absoluteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -26,16 +27,17 @@ export async function generateMetadata({
     },
     description: dictionary.meta.description,
     alternates: {
-      canonical: `https://bravus.games/${localeParam}`,
+      canonical: absoluteUrl(`/${localeParam}`),
       languages: {
-        es: "https://bravus.games/es",
-        en: "https://bravus.games/en",
+        es: absoluteUrl("/es"),
+        en: absoluteUrl("/en"),
+        "x-default": absoluteUrl("/es"),
       },
     },
     openGraph: {
       type: "website",
       locale: localeParam === "es" ? "es_ES" : "en_US",
-      url: `https://bravus.games/${localeParam}`,
+      url: absoluteUrl(`/${localeParam}`),
       siteName: "Bravus Games",
       title: dictionary.meta.ogTitle,
       description: dictionary.meta.ogDescription,
