@@ -23,4 +23,30 @@ export type LegalDocument = {
   sections: LegalSection[];
 };
 
+export type PrivacyGame = {
+  id: string;
+  name: string;
+  version: string;
+  icon: string;
+  iconAlt: string;
+  platform: string;
+  productLine: string;
+  summary: { label: string; value: string }[];
+  sections: LegalSection[];
+};
+
+export type PrivacyDocument = Omit<LegalDocument, "sections"> & {
+  gamesHeading: string;
+  gamesDescription: string;
+  emptyGamesMessage: string;
+  commonSections: LegalSection[];
+  games: PrivacyGame[];
+};
+
+export type LegalContentMap = {
+  legalNotice: LegalDocument;
+  privacy: PrivacyDocument;
+  support: LegalDocument;
+};
+
 export type LegalKey = "legalNotice" | "privacy" | "support";

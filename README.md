@@ -27,6 +27,27 @@ Open [http://localhost:3000](http://localhost:3000). Spanish (`/es`) is the defa
 - `src/components/` — reusable UI building blocks
 - `src/app/[locale]/` — localized pages
 
+## Infrastructure and deployment
+
+- **Source:** the public `bravus-games/web` repository on GitHub (`github.com/bravus-games/web`); `main` is the production working branch.
+- **Hosting:** the `web` project in the Bravus Games Vercel workspace, connected to that GitHub repository.
+- **Domain:** `bravusgames.com` points to the Vercel project.
+- **Deploy:** make and review a change on a branch, merge it into `main`, then check the resulting production deployment and build logs in Vercel. Vercel is connected to GitHub. No deployment is performed by this repository's scripts.
+
+This describes the marketing website only. The Impostor One app backend is a separate Supabase project; it is not hosted by this Vercel project.
+
+## Privacy policy and adding a game
+
+The localized privacy policy is modular. Common studio and website disclosures live in `src/content/legal/privacy/es.ts` and `en.ts` under `commonSections`. Per-game disclosures live in each file's `games` array and use the shared `PrivacyGame` type from `src/content/legal/types.ts`. `LegalPageContent` renders the common section and reusable native `<details>/<summary>` game accordions.
+
+To add a published game:
+
+1. Add one matching entry to both locale `games` arrays, with the same stable kebab-case `id`, localized name, version, icon path and alt text, platform, product line, visual summary and privacy sections.
+2. Keep the `id` permanent after publication because it is the public fragment anchor (for example, `#impostor-one`). Put the icon asset under `public/` and use its site-relative path.
+3. Keep the two entries equivalent in scope and update the game store's privacy disclosures at the same time. Do not add a catalog game until its processing details are confirmed.
+
+Game content is rendered in the initial HTML even while an accordion is collapsed. With a single game its accordion starts open; a matching fragment opens its entry automatically.
+
 ## Adding a game
 
 1. Add an entry in `src/data/games.json`
