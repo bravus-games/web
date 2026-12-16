@@ -124,38 +124,25 @@ function PrivacyGameAccordion({
     <details
       id={game.id}
       open={defaultOpen}
-      className="group scroll-mt-24 overflow-hidden rounded-[20px] border border-border bg-white shadow-[0_8px_32px_rgba(11,16,32,0.04)] open:border-brand/25"
+      className="group scroll-mt-24 border-b border-border"
     >
-      <summary className="flex cursor-pointer list-none items-center gap-4 p-4 outline-none transition-colors hover:bg-muted/70 focus-visible:bg-muted/70 sm:gap-5 sm:p-6 [&::-webkit-details-marker]:hidden">
+      <summary className="flex cursor-pointer list-none items-center gap-4 py-4 outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand sm:gap-5 sm:py-5 [&::-webkit-details-marker]:hidden">
         <Image
           src={game.icon}
           alt={game.iconAlt}
-          width={56}
-          height={70}
-          className="h-[62px] w-[50px] shrink-0 rounded-lg object-cover sm:h-[70px] sm:w-[56px]"
+          width={512}
+          height={512}
+          className="h-12 w-12 shrink-0 rounded-[10px] object-cover sm:h-14 sm:w-14"
         />
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <h3 className="font-display text-[19px] font-semibold tracking-[-0.025em] text-ink sm:text-[22px]">
-              {game.name}
-            </h3>
-            <span className="rounded-full bg-muted px-2.5 py-1 text-[11px] font-semibold text-subtle">
-              {game.version}
-            </span>
-          </div>
-          <span className="mt-1 block text-[13px] leading-relaxed text-subtle sm:text-[14px]">
-            {game.productLine} <span aria-hidden="true">·</span> {game.platform}
-          </span>
-        </div>
-        <span
-          aria-hidden="true"
-          className="ml-auto grid h-9 w-9 shrink-0 place-items-center rounded-full bg-muted text-brand transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none"
-        >
+        <h3 className="min-w-0 flex-1 font-display text-[19px] font-semibold tracking-[-0.025em] text-ink sm:text-[22px]">
+          {game.name}
+        </h3>
+        <span aria-hidden="true" className="shrink-0 text-subtle transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none">
           <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5">
             <path
               d="m6 9 6 6 6-6"
               stroke="currentColor"
-              strokeWidth="1.8"
+              strokeWidth="1.6"
               strokeLinecap="round"
               strokeLinejoin="round"
             />
@@ -163,25 +150,8 @@ function PrivacyGameAccordion({
         </span>
       </summary>
 
-      <div className="border-t border-border px-4 pb-6 pt-5 sm:px-7 sm:pb-8 sm:pt-6">
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
-          {game.summary.map((item) => (
-            <div
-              key={item.label}
-              className="rounded-xl bg-muted px-3.5 py-3 sm:min-h-[94px]"
-            >
-              <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-brand">
-                {item.label}
-              </p>
-              <p className="mt-1 text-[13px] leading-snug text-ink sm:text-[14px]">
-                {item.value}
-              </p>
-            </div>
-          ))}
-        </div>
-        <div className="mt-8">
-          <SectionContent sections={game.sections} headingLevel={4} />
-        </div>
+      <div className="pb-7 pt-2 sm:pb-9 sm:pt-3">
+        <SectionContent sections={game.sections} headingLevel={4} />
       </div>
     </details>
   );
@@ -236,7 +206,7 @@ function PrivacyPageContent({ document }: { document: PrivacyDocument }) {
               ? document.gamesDescription
               : document.emptyGamesMessage}
           </p>
-          <div className="mt-5 space-y-4">
+          <div className="mt-5 border-t border-border">
             {document.games.map((game) => (
               <PrivacyGameAccordion
                 key={game.id}

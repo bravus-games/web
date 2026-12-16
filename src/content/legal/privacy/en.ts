@@ -100,7 +100,7 @@ export const privacyEN: PrivacyDocument = {
         {
           type: "p",
           content: [
-            "We will update this policy when processing, providers, features or legal requirements change. The update date appears at the beginning. Information for each game will be reviewed to reflect how it actually works and to keep it aligned with store information, including Google Play where applicable.",
+            "We will update this policy when the data, purposes or providers involved in processing change, or when legal requirements change. The update date appears at the beginning. Each game's entry will reflect how it actually works and stay aligned with store information, including Google Play where applicable.",
           ],
         },
       ],
@@ -110,28 +110,16 @@ export const privacyEN: PrivacyDocument = {
     {
       id: "impostor-one",
       name: "Impostor One",
-      version: "v1.0.0",
-      icon: "/images/games/el-impostor.svg",
+      icon: "/images/games/impostor-one-play-icon-512.png",
       iconAlt: "Impostor One icon",
-      platform: "Android · Google Play",
-      productLine: "Bravus Games",
-      summary: [
-        { label: "Account", value: "No account or registration required" },
-        { label: "Offline", value: "Games and preferences stored locally" },
-        { label: "Online", value: "Supabase · Database and Realtime" },
-        {
-          label: "Privacy",
-          value: "No ads, purchases, analytics or crash reporting",
-        },
-      ],
       sections: [
         {
-          title: "Data, purposes and legal bases",
+          title: "Data, use and legal basis",
           blocks: [
             {
               type: "p",
               content: [
-                "To host and synchronise an online game, the app processes a name or alias, avatar, player, room and session identifiers, room code, roles, words, votes, scores and game state. These are used to create, maintain and synchronise the game, show it to its participants and protect access to it. Participants can see the public data for their game; role or word information is shown to the relevant participant according to the game rules.",
+                "Impostor One does not require an account or registration and has no ads, purchases, analytics or crash reporting. To create and synchronise online games, it processes a name or alias, avatar, player, room and session identifiers, room code, roles, words, votes, scores and game state. This data is used to manage and display the game to its participants and protect access. Participants see public game data; roles and words are shown according to the game rules.",
               ],
             },
             {
@@ -143,29 +131,29 @@ export const privacyEN: PrivacyDocument = {
           ],
         },
         {
-          title: "Local storage and online features",
+          title: "Local and online data",
           blocks: [
             {
               type: "p",
               content: [
-                "In offline mode, games and preferences are stored on the device and are not synchronised to the backend. They remain there until app data is cleared or the app is uninstalled.",
+                "Games and preferences are stored on the device and are not synchronised to the server. Clear app data or uninstall the app to delete them.",
               ],
             },
             {
               type: "p",
               content: [
-                "The app stores a token on the device and the backend stores its hash to authorise operations; the token is not stored in clear text in the backend. Online play transmits the data needed for the game to Supabase.",
+                "For online games, the app stores a session key (token) on the device. The server stores a cryptographic fingerprint of that key, not the key itself. Clearing app data also deletes the local token.",
               ],
             },
           ],
         },
         {
-          title: "Providers and international transfers",
+          title: "Provider and international transfers",
           blocks: [
             {
               type: "p",
               content: [
-                "Supabase provides database and Realtime infrastructure. The project's primary region is Central EU (Frankfurt), Germany. Supabase states that some metadata, technical logs, telemetry and support data may be processed outside the selected region. See its ",
+                "Online games use Supabase for the database and real-time synchronisation. The project's primary region is Frankfurt, Germany. Supabase states that some technical and support data may be processed outside that region. See its ",
                 {
                   text: "Privacy Policy",
                   href: "https://supabase.com/privacy",
@@ -186,13 +174,13 @@ export const privacyEN: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "Empty rooms are deleted after 6 hours. Occupied rooms are deleted after 24 hours without effective changes. A cleanup task runs every 15 minutes and deletion cascades to associated players.",
+                "Empty rooms expire after 6 hours and occupied rooms after 24 hours without effective changes. They are deleted in the next scheduled cleanup, which runs every 15 minutes, if the service is operating. Associated players are deleted as well.",
               ],
             },
             {
               type: "p",
               content: [
-                "These periods apply to rooms and associated players in the app; they do not set retention periods for technical logs or other data handled by the provider. The local token can be removed by clearing app data. To request deletion of online data, contact Bravus Games at the address in the common section and include the room code or information needed to locate the data, but do not send access secrets.",
+                "These periods apply to the app's rooms and players, not other provider data. To request deletion of online data, email the address in the common section and include the room code. Do not send access keys.",
               ],
             },
           ],
@@ -203,7 +191,7 @@ export const privacyEN: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "The game has no chat, voice, geolocation or access to contacts. Online communications use HTTPS/WSS; access to data is restricted through RLS and operation authorisation via RPC/token.",
+                "The game has no chat, voice, geolocation or access to contacts. Online communications are encrypted in transit. Database rules restrict access to data, and server operations require authorisation with a token.",
               ],
             },
           ],

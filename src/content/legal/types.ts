@@ -26,12 +26,8 @@ export type LegalDocument = {
 export type PrivacyGame = {
   id: string;
   name: string;
-  version: string;
   icon: string;
   iconAlt: string;
-  platform: string;
-  productLine: string;
-  summary: { label: string; value: string }[];
   sections: LegalSection[];
 };
 

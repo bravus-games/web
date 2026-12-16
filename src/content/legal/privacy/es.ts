@@ -100,7 +100,7 @@ export const privacyES: PrivacyDocument = {
         {
           type: "p",
           content: [
-            "Actualizaremos esta política cuando cambien los tratamientos, proveedores, funcionalidades o requisitos legales. La fecha de actualización figura al inicio. La información de cada juego se revisará para reflejar su funcionamiento real y mantenerla alineada con la información de la tienda, incluida Google Play cuando corresponda.",
+            "Actualizaremos esta política cuando cambien los datos, finalidades o proveedores del tratamiento, o los requisitos legales. La fecha de actualización figura al inicio. La ficha de cada juego se mantendrá alineada con su funcionamiento real y con la información de la tienda, incluida Google Play cuando corresponda.",
           ],
         },
       ],
@@ -110,28 +110,16 @@ export const privacyES: PrivacyDocument = {
     {
       id: "impostor-one",
       name: "Impostor One",
-      version: "v1.0.0",
-      icon: "/images/games/el-impostor.svg",
+      icon: "/images/games/impostor-one-play-icon-512.png",
       iconAlt: "Icono de Impostor One",
-      platform: "Android · Google Play",
-      productLine: "Bravus Games",
-      summary: [
-        { label: "Cuenta", value: "No requiere cuenta ni registro" },
-        { label: "Offline", value: "Partidas y preferencias locales" },
-        { label: "Online", value: "Supabase · Database y Realtime" },
-        {
-          label: "Privacidad",
-          value: "Sin anuncios, compras, analítica ni informes de fallos",
-        },
-      ],
       sections: [
         {
-          title: "Datos tratados, finalidades y bases jurídicas",
+          title: "Datos, uso y base jurídica",
           blocks: [
             {
               type: "p",
               content: [
-                "Para alojar y sincronizar una partida online se tratan el nombre o alias, avatar, identificadores de jugador, sala y sesión, código de sala, roles, palabras, votos, puntuaciones y estado de la partida. Se utilizan para crear, mantener y sincronizar la partida, mostrarla a sus participantes y proteger el acceso a ella. Los participantes pueden ver los datos públicos de su partida; la información de rol o palabra se muestra según las reglas del juego a quien corresponda.",
+                "Impostor One no requiere cuenta ni registro y no incluye anuncios, compras, analítica ni informes de fallos. Para crear y sincronizar partidas online, trata el nombre o alias, avatar, identificadores del jugador, sala y sesión, código de sala, roles, palabras, votos, puntuaciones y estado de la partida. Estos datos se usan para gestionar y mostrar la partida a sus participantes y proteger el acceso. Los participantes ven los datos públicos; los roles y palabras se muestran según las reglas del juego.",
               ],
             },
             {
@@ -143,29 +131,29 @@ export const privacyES: PrivacyDocument = {
           ],
         },
         {
-          title: "Almacenamiento local y funcionalidades online",
+          title: "Datos locales y online",
           blocks: [
             {
               type: "p",
               content: [
-                "En modo offline, las partidas y preferencias se guardan en el dispositivo y no se sincronizan con el backend. Permanecen allí hasta que se borren los datos de la aplicación o se desinstale.",
+                "Las partidas y preferencias se guardan en el dispositivo y no se sincronizan con el servidor. Para eliminarlas, borra los datos de la aplicación o desinstálala.",
               ],
             },
             {
               type: "p",
               content: [
-                "La aplicación conserva un token en el dispositivo y el backend conserva su hash para autorizar operaciones; el token no se guarda en claro en el backend. La conexión online transmite a Supabase los datos necesarios para la partida.",
+                "En partidas online, la aplicación guarda una clave de sesión (token) en el dispositivo. El servidor guarda una huella criptográfica de esa clave, no la clave en sí. Al borrar los datos de la aplicación también se elimina el token local.",
               ],
             },
           ],
         },
         {
-          title: "Proveedores y transferencias internacionales",
+          title: "Proveedor y transferencias internacionales",
           blocks: [
             {
               type: "p",
               content: [
-                "Supabase proporciona la infraestructura de base de datos y Realtime. La región principal del proyecto es Central EU (Frankfurt), Alemania. Supabase indica que algunos metadatos, registros técnicos, telemetría y datos de soporte pueden procesarse fuera de la región seleccionada. Consulta su ",
+                "Las partidas online usan Supabase para la base de datos y la sincronización en tiempo real. La región principal del proyecto es Frankfurt, Alemania. Supabase indica que algunos datos técnicos y de soporte pueden procesarse fuera de esa región. Consulta su ",
                 {
                   text: "Política de Privacidad",
                   href: "https://supabase.com/privacy",
@@ -186,13 +174,13 @@ export const privacyES: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "Las salas vacías se eliminan a las 6 horas. Las salas ocupadas se eliminan tras 24 horas sin cambios efectivos. Una tarea de limpieza se ejecuta cada 15 minutos y la eliminación incluye en cascada los jugadores asociados.",
+                "Las salas vacías caducan a las 6 horas y las ocupadas, tras 24 horas sin cambios efectivos. Se eliminan en la siguiente ejecución de limpieza, programada cada 15 minutos, si el servicio está operativo. La eliminación incluye a los jugadores asociados.",
               ],
             },
             {
               type: "p",
               content: [
-                "Estos plazos se aplican a las salas y jugadores asociados de la aplicación; no establecen períodos para registros técnicos u otros datos que gestione el proveedor. El token local puede eliminarse al borrar los datos de la aplicación. Para solicitar la supresión de datos online, contacta con Bravus Games en la dirección indicada en la sección común e incluye el código de sala o la información necesaria para localizar los datos, sin enviar secretos de acceso.",
+                "Estos plazos se refieren a las salas y jugadores de la aplicación, no a otros datos del proveedor. Para solicitar la eliminación de datos online, escribe a la dirección de la sección común e indica el código de sala, sin enviar claves de acceso.",
               ],
             },
           ],
@@ -203,7 +191,7 @@ export const privacyES: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "El juego no incluye chat, voz, geolocalización ni acceso a contactos. La comunicación online usa HTTPS/WSS; el acceso a datos se limita mediante RLS y autorización de operaciones a través de RPC/token.",
+                "El juego no incluye chat, voz, geolocalización ni acceso a contactos. La comunicación online viaja cifrada. El acceso a los datos está restringido por reglas de la base de datos y las operaciones del servidor requieren autorización mediante token.",
               ],
             },
           ],
