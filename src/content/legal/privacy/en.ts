@@ -2,7 +2,7 @@ import type { PrivacyDocument } from "../types";
 
 export const privacyEN: PrivacyDocument = {
   title: "Privacy Policy",
-  updated: "Last updated: December 16, 2026",
+  updated: "Last updated: December 17, 2026",
   metaDescription:
     "Learn how Bravus Games processes and protects personal data on its website and in its video games.",
   gamesHeading: "Privacy by video game",
@@ -119,13 +119,13 @@ export const privacyEN: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "Impostor One does not require an account or registration and has no ads, purchases, analytics or crash reporting. To create and synchronise online games, it processes a name or alias, avatar, player, room and session identifiers, room code, roles, words, votes, scores and game state. This data is used to manage and display the game to its participants and protect access. Participants see public game data; roles and words are shown according to the game rules.",
+                "Impostor One requires no account or registration, has no ads or purchases, and does not include built-in usage analytics or crash reporting tools. To create and synchronise online games, it processes a name or alias, avatar, player, room and session identifiers, room code, roles, words, votes, scores and game state. This data is used to manage and display the game to its participants and protect access. Participants see public game data; roles and words are shown according to the game rules.",
               ],
             },
             {
               type: "p",
               content: [
-                "The legal basis for processing needed to provide online features and save games and preferences offline at the player's request is performance of that functionality (GDPR Article 6(1)(b)). Technical measures to authorise access and prevent misuse are based, where applicable, on the legitimate interest in keeping the service secure and operational (Article 6(1)(f)). Handling requests and applicable legal duties are based on compliance with legal obligations (Article 6(1)(c)). These bases and rights are applied in accordance with the GDPR and applicable Spanish law, including the LOPDGDD.",
+                "The legal basis for processing needed to provide online features and save games and preferences offline at the player's request is performance of that functionality (GDPR Article 6(1)(b)). Technical measures to authorise access, prevent misuse and diagnose issues are based, where applicable, on the legitimate interest in keeping the service secure and operational (Article 6(1)(f)). Handling requests and applicable legal duties are based on compliance with legal obligations (Article 6(1)(c)). These bases and rights are applied in accordance with the GDPR and applicable Spanish law, including the LOPDGDD.",
               ],
             },
           ],
@@ -136,7 +136,7 @@ export const privacyEN: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "Games and preferences are stored on the device and are not synchronised to the server. Clear app data or uninstall the app to delete them.",
+                "Offline games and preferences are stored on the device and are not synchronised to the server. Clear app data or uninstall the app to delete them.",
               ],
             },
             {
@@ -166,6 +166,12 @@ export const privacyEN: PrivacyDocument = {
                 ".",
               ],
             },
+            {
+              type: "p",
+              content: [
+                "When you use Online mode, the Supabase API gateway logs technical connection data: IP address, approximate location inferred from the IP address (country, region and city), user agent (browser or web component information), TLS fingerprint (JA4), request and trace identifiers, server response time and HTTP status code. These logs help operate and protect the online service, detect unusual traffic and diagnose errors or performance issues. The standard API log retention period on Supabase’s Free plan is 24 hours.",
+              ],
+            },
           ],
         },
         {
@@ -191,7 +197,7 @@ export const privacyEN: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "The game has no chat, voice, geolocation or access to contacts. Online communications are encrypted in transit. Database rules restrict access to data, and server operations require authorisation with a token.",
+                "The game works without chat, voice, location permissions or access to contacts. Online communications are encrypted in transit. Database rules restrict access to data, and server operations require authorisation with a token.",
               ],
             },
           ],

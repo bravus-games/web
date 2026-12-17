@@ -2,7 +2,7 @@ import type { PrivacyDocument } from "../types";
 
 export const privacyES: PrivacyDocument = {
   title: "Política de Privacidad",
-  updated: "Última actualización: 16 de diciembre de 2026",
+  updated: "Última actualización: 17 de diciembre de 2026",
   metaDescription:
     "Consulta cómo Bravus Games trata y protege los datos personales en su web y videojuegos.",
   gamesHeading: "Privacidad por videojuego",
@@ -119,13 +119,13 @@ export const privacyES: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "Impostor One no requiere cuenta ni registro y no incluye anuncios, compras, analítica ni informes de fallos. Para crear y sincronizar partidas online, trata el nombre o alias, avatar, identificadores del jugador, sala y sesión, código de sala, roles, palabras, votos, puntuaciones y estado de la partida. Estos datos se usan para gestionar y mostrar la partida a sus participantes y proteger el acceso. Los participantes ven los datos públicos; los roles y palabras se muestran según las reglas del juego.",
+                "Impostor One no requiere cuenta ni registro, no incluye anuncios ni compras y no integra herramientas de analítica de uso ni de informes de fallos. Para crear y sincronizar partidas online, trata el nombre o alias, avatar, identificadores del jugador, sala y sesión, código de sala, roles, palabras, votos, puntuaciones y estado de la partida. Estos datos se usan para gestionar y mostrar la partida a sus participantes y proteger el acceso. Los participantes ven los datos públicos; los roles y palabras se muestran según las reglas del juego.",
               ],
             },
             {
               type: "p",
               content: [
-                "La base jurídica del tratamiento necesario para ofrecer las funciones online y guardar partidas y preferencias offline solicitadas por el jugador es la ejecución de esa funcionalidad (art. 6.1.b RGPD). Las medidas técnicas para autorizar el acceso y evitar usos indebidos se apoyan, cuando corresponda, en el interés legítimo de mantener un servicio seguro y operativo (art. 6.1.f RGPD). La gestión de solicitudes y obligaciones aplicables se basa en el cumplimiento de obligaciones legales (art. 6.1.c RGPD). Las bases y derechos se interpretan conforme al RGPD y a la normativa española aplicable, incluida la LOPDGDD.",
+                "La base jurídica del tratamiento necesario para ofrecer las funciones online y guardar partidas y preferencias offline solicitadas por el jugador es la ejecución de esa funcionalidad (art. 6.1.b RGPD). Las medidas técnicas para autorizar el acceso, evitar usos indebidos y diagnosticar incidencias se apoyan, cuando corresponda, en el interés legítimo de mantener un servicio seguro y operativo (art. 6.1.f RGPD). La gestión de solicitudes y obligaciones aplicables se basa en el cumplimiento de obligaciones legales (art. 6.1.c RGPD). Las bases y derechos se interpretan conforme al RGPD y a la normativa española aplicable, incluida la LOPDGDD.",
               ],
             },
           ],
@@ -136,7 +136,7 @@ export const privacyES: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "Las partidas y preferencias se guardan en el dispositivo y no se sincronizan con el servidor. Para eliminarlas, borra los datos de la aplicación o desinstálala.",
+                "Las partidas offline y las preferencias se guardan en el dispositivo y no se sincronizan con el servidor. Para eliminarlas, borra los datos de la aplicación o desinstálala.",
               ],
             },
             {
@@ -166,6 +166,12 @@ export const privacyES: PrivacyDocument = {
                 ".",
               ],
             },
+            {
+              type: "p",
+              content: [
+                "Al usar el modo Online, la pasarela de API de Supabase registra datos técnicos de la conexión: dirección IP, ubicación aproximada inferida de la IP (país, región y ciudad), agente de usuario (información del navegador o componente web), huella TLS (JA4), identificadores de petición y de traza, tiempo de respuesta del servidor y código de estado HTTP. Estos registros ayudan a operar y proteger el servicio Online, detectar tráfico anómalo y diagnosticar errores o problemas de rendimiento. La retención estándar de los registros de API en el plan gratuito de Supabase es de 24 horas.",
+              ],
+            },
           ],
         },
         {
@@ -191,7 +197,7 @@ export const privacyES: PrivacyDocument = {
             {
               type: "p",
               content: [
-                "El juego no incluye chat, voz, geolocalización ni acceso a contactos. La comunicación online viaja cifrada. El acceso a los datos está restringido por reglas de la base de datos y las operaciones del servidor requieren autorización mediante token.",
+                "El juego funciona sin chat, voz, permisos de ubicación ni acceso a contactos. La comunicación online viaja cifrada. El acceso a los datos está restringido por reglas de la base de datos y las operaciones del servidor requieren autorización mediante token.",
               ],
             },
           ],
