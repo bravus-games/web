@@ -2,7 +2,7 @@ import type { PrivacyDocument } from "../types";
 
 export const privacyES: PrivacyDocument = {
   title: "Política de Privacidad",
-  updated: "Última actualización: 17 de diciembre de 2026",
+  updated: "Última actualización: 22 de diciembre de 2026",
   metaDescription:
     "Consulta cómo Bravus Games trata y protege los datos personales en su web y videojuegos.",
   gamesHeading: "Privacidad por videojuego",
@@ -198,6 +198,53 @@ export const privacyES: PrivacyDocument = {
               type: "p",
               content: [
                 "El juego funciona sin chat, voz, permisos de ubicación ni acceso a contactos. La comunicación online viaja cifrada. El acceso a los datos está restringido por reglas de la base de datos y las operaciones del servidor requieren autorización mediante token.",
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "pueblo-de-lobos",
+      name: "Pueblo de lobos",
+      icon: "/images/games/pueblo-de-lobos-play-icon-512.png",
+      iconAlt: "Icono de Pueblo de lobos",
+      sections: [
+        {
+          title: "Datos y almacenamiento local",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "Pueblo de lobos se juega en un solo móvil y no requiere cuenta ni registro. Para crear y recuperar partidas, la app guarda en el dispositivo los nombres introducidos y su orden, la configuración y asignación de roles, el estado de cada jugador, las acciones nocturnas confirmadas, los votos, las fases y noches jugadas, las eliminaciones y el resultado. También guarda tus preferencias de idioma y sonido. No se piden datos de contacto ni se crean perfiles.",
+              ],
+            },
+            {
+              type: "p",
+              content: [
+                "La partida no se envía ni se sincroniza con un servidor. La app no incorpora servicios de cuenta, partidas online, analítica, publicidad ni informes de fallos. Usa Capacitor para funcionar como app Android y bibliotecas de interfaz; no integra SDKs de analítica, publicidad, cuentas, informes de fallos o almacenamiento remoto que reciban datos de la partida.",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Red y página de privacidad",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "La app no transmite los nombres, roles, votos ni el estado de la partida. Si abres esta política desde la app, el dispositivo carga bravusgames.com. Esa web está alojada en Vercel y puede procesar datos técnicos de conexión para servir y proteger la página, como se explica en la sección común de esta política.",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Conservación y eliminación",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "Los datos de la partida y las preferencias permanecen en el dispositivo hasta que se borran. En Android, puedes eliminarlos desde Ajustes del dispositivo, en la información de Pueblo de lobos, con la opción para borrar los datos de la app, o desinstalando la app. Si juegas en un navegador, borra los datos del sitio en los ajustes de ese navegador. Esto elimina también los nombres, el reparto y el progreso guardados. La app no conserva una copia online de la partida.",
               ],
             },
           ],

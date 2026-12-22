@@ -2,7 +2,7 @@ import type { PrivacyDocument } from "../types";
 
 export const privacyEN: PrivacyDocument = {
   title: "Privacy Policy",
-  updated: "Last updated: December 17, 2026",
+  updated: "Last updated: December 22, 2026",
   metaDescription:
     "Learn how Bravus Games processes and protects personal data on its website and in its video games.",
   gamesHeading: "Privacy by video game",
@@ -198,6 +198,53 @@ export const privacyEN: PrivacyDocument = {
               type: "p",
               content: [
                 "The game works without chat, voice, location permissions or access to contacts. Online communications are encrypted in transit. Database rules restrict access to data, and server operations require authorisation with a token.",
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "pueblo-de-lobos",
+      name: "Pueblo de lobos",
+      icon: "/images/games/pueblo-de-lobos-play-icon-512.png",
+      iconAlt: "Pueblo de lobos icon",
+      sections: [
+        {
+          title: "Data and local storage",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "Pueblo de lobos is played on one mobile device and does not require an account or registration. To create and resume games, the app stores on the device the names entered and their order, role setup and assignments, each player's status, confirmed night actions, votes, game phases and nights, eliminations and the outcome. It also stores your language and sound preferences. The app does not ask for contact details or create profiles.",
+              ],
+            },
+            {
+              type: "p",
+              content: [
+                "Game data is not sent to or synchronised with a server. The app has no account service, online games, analytics, advertising or crash-reporting service. It uses Capacitor to run as an Android app, along with interface libraries; it does not integrate analytics, advertising, account, crash-reporting or remote-storage SDKs that receive game data.",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Network and privacy page",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "The app does not transmit names, roles, votes or game state. If you open this policy from the app, your device loads bravusgames.com. That website is hosted on Vercel and may process technical connection data to deliver and protect the page, as explained in the common section of this policy.",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Retention and deletion",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "Game data and preferences remain on the device until deleted. On Android, you can remove them in your device settings, in Pueblo de lobos app information, using the option to clear app data, or by uninstalling the app. If you play in a browser, clear the site's data in that browser's settings. This also deletes saved names, role setup and game progress. The app keeps no online copy of the game.",
               ],
             },
           ],
