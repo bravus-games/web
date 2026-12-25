@@ -2,7 +2,7 @@ import type { PrivacyDocument } from "../types";
 
 export const privacyES: PrivacyDocument = {
   title: "Política de Privacidad",
-  updated: "Última actualización: 22 de diciembre de 2026",
+  updated: "Última actualización: 25 de diciembre de 2026",
   metaDescription:
     "Consulta cómo Bravus Games trata y protege los datos personales en su web y videojuegos.",
   gamesHeading: "Privacidad por videojuego",
@@ -245,6 +245,71 @@ export const privacyES: PrivacyDocument = {
               type: "p",
               content: [
                 "Los datos de la partida y las preferencias permanecen en el dispositivo hasta que se borran. En Android, puedes eliminarlos desde Ajustes del dispositivo, en la información de Pueblo de lobos, con la opción para borrar los datos de la app, o desinstalando la app. Si juegas en un navegador, borra los datos del sitio en los ajustes de ese navegador. Esto elimina también los nombres, el reparto y el progreso guardados. La app no conserva una copia online de la partida.",
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "mentalidad-de-oveja",
+      name: "Mentalidad de Oveja",
+      icon: "/images/games/mentalidad-de-oveja-play-icon-512.png",
+      iconAlt: "Icono de Mentalidad de Oveja",
+      sections: [
+        {
+          title: "Datos y almacenamiento local",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "Última actualización: 25 de diciembre de 2026. Mentalidad de Oveja se juega en un solo móvil y no requiere cuenta ni registro. La app no envía al servidor los nombres de los jugadores, sus avatares, votos, puntuaciones, preguntas ni el estado de la partida. No incorpora publicidad, analítica de uso ni informes de fallos.",
+              ],
+            },
+            {
+              type: "p",
+              content: [
+                "La partida se mantiene en la memoria del dispositivo mientras está abierta. La app guarda localmente las preferencias de idioma, sonido y vibración en el almacenamiento del dispositivo, y el historial de preguntas usadas durante la sesión en el almacenamiento de sesión del navegador o componente web. Estos datos no se sincronizan con Bravus Games ni con un servidor.",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Funciones externas que eliges usar",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "Si eliges valorar el juego o abrir una ficha de tienda, el dispositivo se conecta con Google Play (",
+                { text: "ficha de Mentalidad de Oveja", href: "https://play.google.com/store/apps/details?id=com.bravusgames.mentalidaddeoveja", external: true },
+                ") o con la ",
+                { text: "App Store de Apple", href: "https://www.apple.com/app-store/", external: true },
+                ". Si compartes el juego, la app abre el menú de compartir del sistema con un enlace público. Si envías una sugerencia, abre tu aplicación de correo con el idioma de la app y la información del navegador o dispositivo rellenados en el borrador. Estos proveedores procesan los datos que reciban conforme a sus propias políticas; Bravus Games no recibe una copia de la actividad de tienda, del contenido compartido ni del correo salvo que tú nos lo envíes.",
+              ],
+            },
+            {
+              type: "p",
+              content: [
+                "Al abrir esta política, tu dispositivo carga bravusgames.com. La web está alojada en Vercel y puede procesar datos técnicos de conexión para servir y proteger la página, como se explica en la información común de esta política.",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Conservación y eliminación",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "El progreso de la partida desaparece al cerrar o recargar la app. Las preferencias locales permanecen hasta que se borran los datos de la app o del sitio, o se desinstala la app. El historial de preguntas de sesión se elimina al cerrar la pestaña o la sesión del componente web. No existe una copia de la partida en los servidores de Bravus Games.",
+              ],
+            },
+            {
+              type: "p",
+              content: [
+                "Para consultas sobre privacidad, escribe a ",
+                { text: "hello@bravusgames.com", href: "mailto:hello@bravusgames.com" },
+                ". Puedes ejercer los derechos que te reconozca la normativa aplicable conforme a la sección común de esta política.",
               ],
             },
           ],

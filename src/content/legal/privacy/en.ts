@@ -2,7 +2,7 @@ import type { PrivacyDocument } from "../types";
 
 export const privacyEN: PrivacyDocument = {
   title: "Privacy Policy",
-  updated: "Last updated: December 22, 2026",
+  updated: "Last updated: December 25, 2026",
   metaDescription:
     "Learn how Bravus Games processes and protects personal data on its website and in its video games.",
   gamesHeading: "Privacy by video game",
@@ -245,6 +245,71 @@ export const privacyEN: PrivacyDocument = {
               type: "p",
               content: [
                 "Game data and preferences remain on the device until deleted. On Android, you can remove them in your device settings, in Pueblo de lobos app information, using the option to clear app data, or by uninstalling the app. If you play in a browser, clear the site's data in that browser's settings. This also deletes saved names, role setup and game progress. The app keeps no online copy of the game.",
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "mentalidad-de-oveja",
+      name: "Mentalidad de Oveja",
+      icon: "/images/games/mentalidad-de-oveja-play-icon-512.png",
+      iconAlt: "Mentalidad de Oveja icon",
+      sections: [
+        {
+          title: "Data and local storage",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "Last updated: December 25, 2026. Mentalidad de Oveja is played on one mobile device and does not require an account or registration. The app does not send player names, avatars, votes, scores, questions or game state to a server. It does not include advertising, usage analytics or crash reporting.",
+              ],
+            },
+            {
+              type: "p",
+              content: [
+                "The game remains in the device's memory while it is open. The app stores language, sound and vibration preferences locally on the device, and the history of questions used during a session in the browser or web component's session storage. This data is not synchronised with Bravus Games or a server.",
+              ],
+            },
+          ],
+        },
+        {
+          title: "External features you choose to use",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "If you choose to rate the game or open a store listing, your device connects to Google Play (",
+                { text: "Mentalidad de Oveja listing", href: "https://play.google.com/store/apps/details?id=com.bravusgames.mentalidaddeoveja", external: true },
+                ") or the ",
+                { text: "Apple App Store", href: "https://www.apple.com/app-store/", external: true },
+                ". If you share the game, the app opens the system share sheet with a public link. If you send feedback, it opens your email app with the app language and browser or device information prefilled in a draft. These providers process the data they receive under their own policies. Bravus Games does not receive a copy of store activity, shared content or email unless you send it to us.",
+              ],
+            },
+            {
+              type: "p",
+              content: [
+                "When you open this policy, your device loads bravusgames.com. The website is hosted on Vercel and may process technical connection data to deliver and protect the page, as explained in the common information section of this policy.",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Retention and deletion",
+          blocks: [
+            {
+              type: "p",
+              content: [
+                "Game progress is cleared when you close or reload the app. Local preferences remain until you clear app or site data, or uninstall the app. The session question history is removed when you close the tab or end the web component session. Bravus Games does not keep an online copy of the game.",
+              ],
+            },
+            {
+              type: "p",
+              content: [
+                "For privacy enquiries, email ",
+                { text: "hello@bravusgames.com", href: "mailto:hello@bravusgames.com" },
+                ". You may exercise the rights available under applicable law as described in the common section of this policy.",
               ],
             },
           ],
